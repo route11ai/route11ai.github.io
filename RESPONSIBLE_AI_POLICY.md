@@ -1,5 +1,5 @@
 # Responsible AI Research Policy
-Version 1.0 | 29 November 2026
+Version 1.1 | 29 November 2026
 
 ## Purpose and scope
 Route11 AI Labs believes in responsible AI research and the ethical development and use of AI for the benefit of all humanity. This policy applies to lab research, experiments, datasets, code, models, publications and collaborations.
@@ -24,6 +24,8 @@ Release options include full publication, redaction, staged access or withholdin
 Stop affected activity when credible serious harm or a security issue is identified; contain exposure, preserve relevant evidence securely, notify maintainers privately and assess required notifications and remediation. Do not post sensitive vulnerability details in public issues. Maintain a record of decisions and lessons learned.
 
 ## Oversight and accountability
+Abhishek Shrivastava (AI Research), Founder of Route11 AI Labs, holds ultimate internal governance accountability and approves significant research and release decisions. The Founder may delegate review to qualified maintainers or seek independent advice; unresolved serious risks must not be bypassed by leadership approval.
+
 Maintainers are responsible for documenting reviews and addressing concerns. Seek external ethical, legal or technical review when expertise or independence is needed. This policy does not imply certification or legal compliance by itself. Applicable laws, including data protection and AI obligations where relevant, must be assessed for each project.
 
 ## Review
