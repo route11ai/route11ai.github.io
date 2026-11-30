@@ -1,10 +1,10 @@
 # Route11 AI Labs
-**Open Applied AI Research & Engineering**
+**Open Collaborative Applied AI Research & Engineering**
 
 Route11 AI Labs is a founder-led, open, hybrid Applied AI research initiative connecting research with engineering to develop practical AI tools, frameworks, algorithms and technologies. We welcome computer scientists, AI scientists, AI researchers, AI engineers, AI developers, software developers, domain experts and aspiring contributors.
 
-## Build the community with us
-This is an open invitation to contribute to a community applying AI research to build useful AI technology, tools and frameworks. Explore new AI research opportunities, propose research ideas, initiate collaborations, run joint experiments and help engineer practical open-source solutions. Academic credentials are not required. These are collaborative opportunities, not guaranteed employment or funding. Our work is in its founding phase; proposed projects are not finished products.
+## Open collaboration — build with us
+This is an open invitation to collaborate and jointly build a community applying AI research to build useful AI technology, tools and frameworks. Explore new AI research opportunities, propose research ideas, initiate collaborations, run joint experiments and help engineer practical open-source solutions. Academic credentials are not required. These are collaborative opportunities, not guaranteed employment or funding. Our work is in its founding phase; proposed projects are not finished products.
 
 **Responsible AI for Humanity.** · **Think Infinite.**
 
