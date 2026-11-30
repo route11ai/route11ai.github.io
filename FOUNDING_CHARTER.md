@@ -1,15 +1,18 @@
 # Route11 AI Labs — Founding Charter
-Version 1.2 | 30 November 2026
+Version 1.3 | 30 November 2026
 
 **Intelligence Beyond Scale.**  
 **Think Infinite.**  
 **Responsible AI for Humanity.**
 
 ## 1. Identity and purpose
-Route11 AI Labs is an open, hybrid Applied AI research and engineering initiative in its founding phase. It brings together AI researchers, AI engineers, software developers and domain experts to translate research into practical tools, frameworks, algorithms, prototypes and technologies for the benefit of humanity.
+Route11 AI Labs is an open, hybrid Applied AI research and engineering initiative in its founding phase. It brings together computer scientists, AI scientists, AI researchers, AI engineers, software and AI developers, and domain experts to translate research into practical tools, frameworks, algorithms, prototypes and technologies for the benefit of humanity.
 
 ## 2. Vision and mission
 We envision a future where intelligent systems expand human capability while respecting human dignity, autonomy and rights. Our mission is to investigate real-world problems, develop and test AI methods, engineer usable prototypes and open-source tools, and share evidence and technology responsibly. Research and engineering are complementary, equally valued contributions.
+
+## Open community and research opportunities
+Route11 AI Labs is an open initiative inviting contributors to build a collaborative community that applies AI research to create useful AI technology, tools and frameworks. We welcome new research collaborations, interdisciplinary partnerships, joint experiments and opportunities to explore emerging AI research directions. Contributors may propose new projects, investigate research questions or help turn ideas into working technology, regardless of academic credentials. Opportunities are collaborative invitations, not promises of employment, funding or formal academic affiliation.
 
 ## 3. Founding principles
 - Human welfare, safety, fairness, privacy and accountability come before technical ambition.
