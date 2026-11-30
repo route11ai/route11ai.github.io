@@ -13,3 +13,8 @@ Propose a problem; discuss feasibility and complementary expertise; agree on sco
 Participation is voluntary. No employment, funding, computing access, co-authorship or guaranteed matching is implied. Credit is based on actual contributions and agreed authorship criteria. Existing open-source licenses remain in force. Do not disclose sensitive information in public issues. Review the [Responsible AI Policy](RESPONSIBLE_AI_POLICY.md), [Founding Charter](FOUNDING_CHARTER.md) and [Licensing Policy](LICENSING.md) before contributing.
 
 Founder-led governance applies. Maintainers may accept, request revisions, defer or decline proposals according to feasibility, safety, mission alignment and available capacity.
+
+## Organizational support and funding
+Route11 Consulting, a German-based company, intends to support promising collaborations in identifying grants, funding programmes, partnerships and sponsorship, and preparing eligible proposals. Contributor compensation and computing support depend on funding secured, eligibility, written agreements and funder rules; no funding or employment is guaranteed. The lab is a non-profit-oriented research arm, not a claim of separately registered charitable or tax-exempt status.
+
+[Research agenda and roadmap](RESEARCH_AGENDA.md)
