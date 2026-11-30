@@ -1,26 +1,26 @@
-# Initial applied research protocols — November 2026
+# Initial applied AI research protocols — November 2026
 
-Status: proposed experiments, not completed research. No partner data or external validation is claimed.
+Status: proposed research and engineering work, not completed or validated research. No industry-specific use cases are in scope.
 
-## R11-C01: Intervention selection under confounding
+## R11-C01 — Causal AI and Causal Intelligence
+Research questions: How reliably can methods discover causal structure, estimate interventions and reason about counterfactuals under explicit assumptions?
 
-Application: manufacturing process improvement. Can an estimator distinguish a useful intervention from a correlation driven by operating conditions?
+Framework objective: modular synthetic structural causal model generators, reference estimators, experiment configuration, evaluation and reproducibility tooling.
 
-Design: generate synthetic structural causal models with observed confounders, treatment and continuous outcome. Vary overlap, sample size, nonlinear effects and unobserved confounding. Compare naive difference in means, regression adjustment and propensity-weighted estimates. Use known interventional ground truth to measure absolute effect error, interval coverage and policy regret. Report failures under violated identification assumptions separately. Do not infer causal effects from observational data without stating assumptions.
+Initial experiment: vary sample size, overlap, nonlinear effects and observed/unobserved confounding in synthetic models with known ground truth. Compare naive difference in means, regression adjustment and propensity weighting. Measure effect estimation error and interval coverage; report failures when identification assumptions are violated. Extend later to graph recovery and counterfactual benchmarks where ground truth is available.
 
-## R11-V01: Constraint-checked autonomous purchasing
+## R11-V01 — Mathematically Verifiable AI
+Research questions: How can specified properties of AI outputs or reasoning be checked using mathematical and computational methods?
 
-Application: enterprise purchasing workflows. Can a deterministic pre-execution gate enforce spending limits and supplier authorization on proposed agent actions?
+Framework objective: modular property specifications, deterministic validators, synthetic test generators, formal verification interfaces and evaluation tooling.
 
-Design: model integer-cent budgets, supplier allowlists and approval state. Compare ungated proposals with a deterministic checker; later compare a bounded formal model against implementation traces. Measure unsafe acceptance, valid-action rejection and latency. Include malformed requests, stale state and concurrent actions in subsequent tests. A checker does not verify the entire agent; guarantees depend on model, state freshness and enforcement boundary.
+Initial experiment: generate bounded synthetic outputs and explicit logical or arithmetic constraints with known validity labels. Compare unchecked outputs with deterministic checks. Measure false acceptance, false rejection and runtime. Later explore bounded formal models and solver-backed checks. Test results are not proofs; formal guarantees apply only to specified properties, models and assumptions.
 
-## Reproducibility
+## Shared engineering milestones
+1. Define interfaces, hypotheses and baseline tests.
+2. Implement minimal framework modules and runnable examples.
+3. Publish reproducible tests, configurations, seeds, results and limitations.
+4. Invite independent replication, code review and extensions.
+5. Release reusable tools after responsible AI and licensing review.
 
-Publish source, seed, configurations, expected behavior, raw outputs and limitations. Separate synthetic tests from real-world evaluation. Require independent replication before claiming a scientific finding. Seek domain partners only after baseline experiments are documented.
-
-## First milestones
-
-1. Implement and run baseline simulations.
-2. Publish reproducible results, including negative findings.
-3. Review assumptions with domain scientists.
-4. Evaluate against representative, appropriately authorized data.
+No industry-specific deployment or data collection is planned at this stage. All experiments should follow the Responsible AI Research Policy.
