@@ -11,3 +11,8 @@ This is an open invitation to collaborate and jointly build a community applying
 Founder: Abhishek Shrivastava (AI Research).
 
 [Founding Charter](FOUNDING_CHARTER.md) · [Responsible AI Research Policy](RESPONSIBLE_AI_POLICY.md) · [Licensing](LICENSING.md)
+
+## Organizational support and funding
+Route11 Consulting, a German-based company, intends to support promising collaborations in identifying grants, funding programmes, partnerships and sponsorship, and preparing eligible proposals. Contributor compensation and computing support depend on funding secured, eligibility, written agreements and funder rules; no funding or employment is guaranteed. The lab is a non-profit-oriented research arm, not a claim of separately registered charitable or tax-exempt status.
+
+[Research agenda and roadmap](RESEARCH_AGENDA.md)
