@@ -1,5 +1,5 @@
 # Route11 AI Labs — Founding Charter
-Version 1.3 | 30 November 2026
+Version 1.4 | 30 November 2026
 
 **Intelligence Beyond Scale.**  
 **Think Infinite.**  
@@ -11,8 +11,8 @@ Route11 AI Labs is an open, hybrid Applied AI research and engineering initiativ
 ## 2. Vision and mission
 We envision a future where intelligent systems expand human capability while respecting human dignity, autonomy and rights. Our mission is to investigate real-world problems, develop and test AI methods, engineer usable prototypes and open-source tools, and share evidence and technology responsibly. Research and engineering are complementary, equally valued contributions.
 
-## Open community and research opportunities
-Route11 AI Labs is an open initiative inviting contributors to build a collaborative community that applies AI research to create useful AI technology, tools and frameworks. We welcome new research collaborations, interdisciplinary partnerships, joint experiments and opportunities to explore emerging AI research directions. Contributors may propose new projects, investigate research questions or help turn ideas into working technology, regardless of academic credentials. Opportunities are collaborative invitations, not promises of employment, funding or formal academic affiliation.
+## Open collaboration and research opportunities
+Route11 AI Labs is an open collaboration initiative inviting participants to jointly build a community that applies AI research to create useful AI technology, tools and frameworks. We welcome new research collaborations, interdisciplinary partnerships, joint experiments and opportunities to explore emerging AI research directions. Contributors may propose new projects, investigate research questions or help turn ideas into working technology, regardless of academic credentials. Participation is based on voluntary, open collaboration rather than formal membership or recruitment. Opportunities are collaborative invitations, not promises of employment, funding or formal academic affiliation.
 
 ## 3. Founding principles
 - Human welfare, safety, fairness, privacy and accountability come before technical ambition.
