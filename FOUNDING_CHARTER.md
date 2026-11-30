@@ -1,5 +1,5 @@
 # Route11 AI Labs — Founding Charter
-Version 1.4 | 30 November 2026
+Version 1.5 | 30 November 2026
 
 **Intelligence Beyond Scale.**  
 **Think Infinite.**  
@@ -44,3 +44,8 @@ Public research outputs will use clearly identified licenses. Openness does not 
 This charter is a living document. Material changes should be proposed through GitHub, reviewed by maintainers, approved by the Founder and recorded in version history. It expresses research commitments and does not establish a separate legal entity.
 
 See [Responsible AI Research Policy](RESPONSIBLE_AI_POLICY.md) and [Licensing Policy](LICENSING.md).
+
+## 9. Organizational support and funding
+Route11 Consulting, a German-based company, intends to support promising collaborations in identifying grants, funding programmes, partnerships and sponsorship, and preparing eligible proposals. Contributor compensation and computing support depend on funding secured, eligibility, written agreements and funder rules; no funding or employment is guaranteed. The lab is a non-profit-oriented research arm, not a claim of separately registered charitable or tax-exempt status.
+
+[Research agenda and roadmap](RESEARCH_AGENDA.md)
