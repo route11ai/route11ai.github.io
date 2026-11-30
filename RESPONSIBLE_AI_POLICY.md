@@ -1,8 +1,8 @@
 # Responsible AI Research Policy
-Version 1.1 | 29 November 2026
+Version 1.2 | 30 November 2026
 
 ## Purpose and scope
-Route11 AI Labs believes in responsible AI research and the ethical development and use of AI for the benefit of all humanity. This policy applies to lab research, experiments, datasets, code, models, publications and collaborations.
+Route11 AI Labs believes in responsible AI research and the ethical development and use of AI for the benefit of all humanity. This policy applies to applied research, engineering, prototypes, tools, integrations, experiments, datasets, code, models, publications and collaborations, including testing and responsible deployment where appropriate.
 
 ## Research requirements
 1. Define the intended benefit, affected stakeholders, foreseeable harms and misuse pathways before starting.
