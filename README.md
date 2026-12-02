@@ -12,6 +12,10 @@ Founder: Abhishek Shrivastava (AI Research).
 
 [Founding Charter](FOUNDING_CHARTER.md) · [Responsible AI Research Policy](RESPONSIBLE_AI_POLICY.md) · [Licensing](LICENSING.md)
 
+## Start here — Open Collaboration Hub
+
+[Community welcome](COMMUNITY.md) · [Choose a contribution task](CONTRIBUTION_BOARD.md) · [Community discussions](https://github.com/route11ai/route11ai.github.io/discussions)
+
 ## Start contributing
 [Contribution guide](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Open tasks](https://github.com/route11ai/route11ai.github.io/issues) · [Find collaborators](https://github.com/route11ai/route11ai.github.io/issues/new?template=collaboration.md) · [Propose an idea](https://github.com/route11ai/route11ai.github.io/issues/new?template=research_proposal.md)
 
